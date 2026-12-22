@@ -1,0 +1,60 @@
+provider: Sektor7
+website: https://sektor7.institute
+price-category: value
+previews-available: true
+access-period: lifetime
+discount-bulk-purchase: true
+focus:
+  - RT
+  - PT
+  - MD
+trainings:
+  - title: RTO Malware Development Essentials
+    short-description: Introduction to Windows offensive tool development, covering droppers, trojans, and code injection in C and Assembly.
+    tags: Windows, C, Assembly, Dropper, Trojan, Payload Injection
+    price: 249 USD
+    with-labs: true
+    type:
+      - all
+  - title: RTO Malware Development Intermediate
+    short-description: Intermediate offensive development techniques on Windows, including API hooking, 32/64-bit migrations, and reflective DLLs.
+    tags: API Hooking, Reflective Binaries, Windows, C, OST
+    price: 249 USD
+    with-labs: true
+    type:
+      - all
+  - title: RTO Malware Development Advanced Vol 1
+    short-description: Advanced user-land Windows techniques, covering rootkits, COFF objects, exception handling, and data hiding.
+    tags: Rootkit, COFF, User-land, Windows, Malware Development
+    price: 249 USD
+    with-labs: true
+    type:
+      - all
+  - title: RTO Malware Development Advanced Vol 2
+    short-description: Windows kernel-level programming, kernel object manipulation, and silencing ETW telemetry.
+    tags: Kernel, Windows, ETW, Rootkit, Driver
+    price: 249 USD
+    with-labs: true
+    type:
+      - all
+  - title: RTO Windows Evasion
+    short-description: Techniques for bypassing modern Endpoint Detection and Response (EDR) and Antivirus (AV) solutions on Windows.
+    tags: Evasion, EDR, AV, Bypass, Windows
+    price: 249 USD
+    with-labs: true
+    type:
+      - all
+  - title: RTO Privilege Escalation
+    short-description: Practical privilege escalation methods in Windows environments to elevate access from a standard user to SYSTEM.
+    tags: Privilege Escalation, Windows, Red Team, SYSTEM
+    price: 249 USD
+    with-labs: true
+    type:
+      - all
+  - title: RTO Windows Persistence
+    short-description: Comprehensive overview and implementation of dozens of persistence mechanisms on Windows systems.
+    tags: Persistence, Windows, Red Team, Post-Exploitation
+    price: 249 USD
+    with-labs: true
+    type:
+      - all
